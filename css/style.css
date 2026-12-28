@@ -210,6 +210,18 @@ h3 { font-size: 1.15rem; margin: 1.5rem 0 .75rem; }
 .resource .desc { color: var(--muted); }
 .resource .link { margin-top: .6rem; }
 
+.tag {
+  display: inline-block;
+  padding: .1rem .5rem;
+  background: var(--gold-light);
+  color: var(--navy-dark);
+  border-radius: 3px;
+  font-size: .8rem;
+  font-weight: 600;
+  letter-spacing: .02em;
+}
+p.tag { margin: 0 0 .5rem; }
+
 .updated {
   color: var(--muted);
   font-size: .9rem;
